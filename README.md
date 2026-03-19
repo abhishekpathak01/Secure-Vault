@@ -1,16 +1,51 @@
-# vault
+# 🔐 Secure Vault
 
-A new Flutter project.
+A modern Flutter Password Manager App to securely store and manage credentials with a clean and minimal UI.
 
-## Getting Started
+---
 
-This project is a starting point for a Flutter application.
+## 🚀 Features
 
-A few resources to get you started if this is your first Flutter project:
+- Master Password Authentication  
+- Add & Manage Passwords  
+- Clean & Modern UI  
+- Secure Local Storage  
+- Fast & Smooth Performance  
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+---
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## 📸 Screenshots
+
+### 🏠 Main Screen
+<img src="Assets/Screenshot/MainScreen.png" width="300"/>
+
+### 🔐 Master Password Screen
+<img src="Assets/Screenshot/MasterPasswordScreen.png" width="300"/>
+
+### ➕ Add Password Screen
+<img src="Assets/Screenshot/AddingPasswordScreen.png" width="300"/>
+
+### ✅ After Adding Password
+<img src="Assets/Screenshot/AfterAddingScreen.png" width="300"/>
+---
+
+## 📂 Project Structure
+
+
+lib/
+│
+├── main.dart
+├── Models/
+├── Screens/
+├── Widgets/
+
+
+---
+
+## 🛠️ Tech Stack
+
+- Flutter  
+- Dart  
+- Material UI  
+
+---
